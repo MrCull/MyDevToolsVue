@@ -1,6 +1,121 @@
 {
+  "routes": [
+    {
+      "route": "/json",
+      "rewrite": "/json/index.html"
+    },
+    {
+      "route": "/sql",
+      "rewrite": "/sql/index.html"
+    },
+    {
+      "route": "/csharp",
+      "rewrite": "/csharp/index.html"
+    },
+    {
+      "route": "/diff",
+      "rewrite": "/diff/index.html"
+    },
+    {
+      "route": "/branch",
+      "rewrite": "/branch/index.html"
+    },
+    {
+      "route": "/regex",
+      "rewrite": "/regex/index.html"
+    },
+    {
+      "route": "/text",
+      "rewrite": "/text/index.html"
+    },
+    {
+      "route": "/markdown",
+      "rewrite": "/markdown/index.html"
+    },
+    {
+      "route": "/container",
+      "rewrite": "/container/index.html"
+    },
+    {
+      "route": "/guid",
+      "rewrite": "/guid/index.html"
+    },
+    {
+      "route": "/password",
+      "rewrite": "/password/index.html"
+    },
+    {
+      "route": "/hash",
+      "rewrite": "/hash/index.html"
+    },
+    {
+      "route": "/qrcode",
+      "rewrite": "/qrcode/index.html"
+    },
+    {
+      "route": "/cron",
+      "rewrite": "/cron/index.html"
+    },
+    {
+      "route": "/randomnumbers",
+      "rewrite": "/randomnumbers/index.html"
+    },
+    {
+      "route": "/fakedata",
+      "rewrite": "/fakedata/index.html"
+    },
+    {
+      "route": "/timezone",
+      "rewrite": "/timezone/index.html"
+    },
+    {
+      "route": "/numberbase",
+      "rewrite": "/numberbase/index.html"
+    },
+    {
+      "route": "/unit",
+      "rewrite": "/unit/index.html"
+    },
+    {
+      "route": "/timestamp",
+      "rewrite": "/timestamp/index.html"
+    },
+    {
+      "route": "/encode",
+      "rewrite": "/encode/index.html"
+    },
+    {
+      "route": "/jwt",
+      "rewrite": "/jwt/index.html"
+    },
+    {
+      "route": "/color",
+      "rewrite": "/color/index.html"
+    },
+    {
+      "route": "/dataconvert",
+      "rewrite": "/dataconvert/index.html"
+    },
+    {
+      "route": "/todo",
+      "rewrite": "/todo/index.html"
+    }
+  ],
   "navigationFallback": {
     "rewrite": "/index.html",
-    "exclude": ["/static/*", "/assets/*", "/*.css", "/*.js", "/*.png", "/*.ico"]
+    "exclude": [
+      "/static/*",
+      "/assets/*",
+      "/*.css",
+      "/*.js",
+      "/*.png",
+      "/*.ico",
+      "/*.svg",
+      "/*.xml",
+      "/*.txt"
+    ]
+  },
+  "mimeTypes": {
+    ".xml": "application/xml"
   }
 }

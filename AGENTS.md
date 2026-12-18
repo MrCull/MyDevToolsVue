@@ -14,6 +14,7 @@ npm run test:e2e    # preview the built app and run Cypress
 
 - `src/toolRegistry.ts` is the single source of truth for tool metadata, paths, category membership, icons, search, and lazy component loaders.
 - Routes use named lazy loaders and `route.meta.toolId`; never look up a tool by comparing raw paths.
+- SEO: `src/seoMeta.ts` builds per-page title/description/canonical/JSON-LD; `src/seo.ts` applies it on navigation, and `vite/seoPlugin.ts` emits pre-rendered `dist/<tool>/index.html`, `sitemap.xml` and `robots.txt` from the registry at build time. Every new tool needs a `{ "route": "/x", "rewrite": "/x/index.html" }` entry in `staticwebapp.config.json` (the build fails without it).
 - `App.vue` owns the attached-tabs shell. New shell UI belongs in `components/shell/`; shared presentational primitives belong in `components/ui/` or `assets/ui.css`.
 - Theme tokens live in `assets/tokens.css` and `assets/theme.css`. The resolved theme is an attribute on `<html>` and the preference is stored as `dark`, `light`, or `system` under `theme`.
 - Tool SFCs retain their behavior and test hooks. Every element Cypress touches must have a `data-test-id`; preserve `v-if` output/placeholder swaps and native disabled controls.
