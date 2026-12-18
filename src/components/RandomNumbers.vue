@@ -60,7 +60,7 @@
             <div class="output-section">
                 <h2 class="section-title">Generated Numbers</h2>
                 <div v-if="numbers.length" class="numbers-list" data-test-id="numbers-output">
-                    <div v-for="number in numbers" :key="number" class="number-item">
+                    <div v-for="(number, index) in numbers" :key="index" class="number-item">
                         <span class="number-value" :class="{ 'copied': copiedNumbers.has(number) }">{{ number }}</span>
                         <button @click="copyToClipboard(number)" class="copy-btn" :class="{ 'copied': copiedNumbers.has(number) }" :data-test-id="'copy-btn-' + number">
                             {{ copiedNumbers.has(number) ? 'Copied!' : 'Copy' }}

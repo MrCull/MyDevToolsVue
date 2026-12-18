@@ -36,7 +36,8 @@ describe('Random Numbers Component', () => {
     cy.get('[data-test-id=generate-btn]').click();
     cy.get('[data-test-id=numbers-output] .number-item').first().then($item => {
       const number = $item.find('.number-value').text();
-      cy.get(`[data-test-id=copy-btn-${number}]`).click();
+      // Duplicates are possible, so click this item's own button rather than a test id lookup
+      cy.wrap($item).find(`[data-test-id=copy-btn-${number}]`).click();
       cy.get('@writeText').should('have.been.calledWith', number);
     });
   });
